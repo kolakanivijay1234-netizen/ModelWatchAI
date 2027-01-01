@@ -2,6 +2,10 @@
 
 **AI Model Reliability, Observability & Monitoring Platform**
 
+- **Live Application (Vercel):** https://frontend-liard-one-78.vercel.app
+- **Source Code (GitHub):** https://github.com/kolakanivijay1234-netizen/ModelWatchAI
+- **Backend Deployment (Render Blueprint):** `render.yaml` (FastAPI + Managed PostgreSQL)
+
 ModelWatch AI is a full-stack web application built with **React + TypeScript + Vite + Tailwind CSS** on the frontend and **FastAPI + SQLAlchemy + Pydantic** on the backend. It monitors AI model endpoints, tracks latency percentiles (avg, P50, P95, P99), error rates, token usage, configurable cost estimates, benchmark evaluations, drift/behaviour changes, explainable reliability scores, incidents, alerts, and tamper-evident hash-linked audit logs.
 
 ---
